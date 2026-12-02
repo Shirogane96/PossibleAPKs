@@ -1,0 +1,9 @@
+package,version_name,version_code,source_url,sha256,downloaded_at_utc,reason
+com.nextcloud.client,35.0.2,350000290,https://f-droid.org/repo/com.nextcloud.client_350000290.apk,c9ba2e85b13fee457238f959d367223834db44ec14531ec93abb2be97ab3fcff,2026-11-08T15:24:46+00:00,cloud storage; multi-account login
+com.keylesspalace.tusky,33.1,145,https://f-droid.org/repo/com.keylesspalace.tusky_145.apk,8154cabe67374f2e1f477fc4de8a44bbefe3cafdfa1b05495a6a9f762c6efd7d,2026-11-08T15:24:53+00:00,Mastodon client; login screen
+org.jellyfin.mobile,2.7.3,2070399,https://f-droid.org/repo/org.jellyfin.mobile_2070399.apk,f9f4b3ab46cc9434df811194c2d4351417f4db83a4c1a0facd0a662d69533f7f,2026-11-08T15:24:57+00:00,media server client; server login
+net.thunderbird.android,24.0,33,https://f-droid.org/repo/net.thunderbird.android_33.apk,473b33da5963d0a4261a834c845aaf8e3878309565e9f40e61f6e5def21565e5,2026-11-08T15:25:03+00:00,email client; account login
+com.seafile.seadroid2,4.0.15,450,https://f-droid.org/repo/com.seafile.seadroid2_450.apk,51295131d3063aef490ae11ccef2af603485a8b96669121b4a5cddfd8c8ccddc,2026-11-08T15:25:12+00:00,file sync; account login
+eu.siacs.conversations,2.21.0+free,4218304,https://f-droid.org/repo/eu.siacs.conversations_4218304.apk,d7e7134f24a0a10c81a3132b3ca3a42246387ae1d595256f507ae2585131e461,2026-11-08T15:25:21+00:00,XMPP chat; account login
+de.tutao.tutanota,365.261030.0,396734,https://f-droid.org/repo/de.tutao.tutanota_396734.apk,0a4dc7886db02c69f9c9193e24a20fef5abe53aaa06a08a3e1eafac5df0a3d10,2026-11-08T15:25:37+00:00,encrypted email; account login
+io.homeassistant.companion.android.minimal,2026.11.1-minimal,25506,https://f-droid.org/repo/io.homeassistant.companion.android.minimal_25506.apk,61d96f4bcfb1f890aa10dd66dbeba55ffcdea8d98be56989360dbbffd0e81f49,2026-11-08T15:25:51+00:00,smart home; server login

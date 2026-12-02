@@ -1,0 +1,8 @@
+com.nextcloud.client, cloud storage; multi-account login
+com.keylesspalace.tusky, Mastodon client; login screen
+org.jellyfin.mobile, media server client; server login
+net.thunderbird.android, email client; account login
+com.seafile.seadroid2, file sync; account login
+eu.siacs.conversations, XMPP chat; account login
+de.tutao.tutanota, encrypted email; account login
+io.homeassistant.companion.android.minimal, smart home; server login
